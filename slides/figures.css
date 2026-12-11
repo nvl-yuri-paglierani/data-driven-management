@@ -1,0 +1,16 @@
+
+
+
+.reveal .methods-table table {
+  margin-left: 0;
+  font-size: 0.82em;
+}
+
+.reveal .methods-table td,
+.reveal .methods-table th {
+  padding: 0.22em 0.6em;
+}
+
+.reveal .methods-table td:first-child {
+  white-space: nowrap;
+}

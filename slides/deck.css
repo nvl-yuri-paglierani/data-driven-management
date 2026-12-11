@@ -1,0 +1,1596 @@
+
+
+
+.reveal {
+  font-family: var(--ws-font-sans);
+}
+
+
+.reveal .slides section .fragment {
+  transform: translateY(10px);
+  transition: opacity 0.45s ease, transform 0.45s ease, visibility 0.45s;
+}
+
+.reveal .slides section .fragment.visible {
+  transform: none;
+}
+
+
+.reveal .slides section ul {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reveal .slides section ul > li {
+  margin: 0 0 0.5em;
+}
+
+.reveal .slides section ul > li:last-child {
+  margin-bottom: 0;
+}
+
+.reveal blockquote {
+  width: auto;
+  margin: 1.4em 0 0;
+  padding: 0 0 0 1em;
+  border-left: 1px solid var(--ws-rule);
+}
+
+
+.reveal .outcomes ol,
+.reveal .steps ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: item;
+}
+
+.reveal .outcomes li,
+.reveal .steps li,
+.reveal .agenda > div {
+  position: relative;
+  padding-left: 1.8em;
+  counter-increment: item;
+}
+
+.reveal .outcomes li::before,
+.reveal .steps li::before,
+.reveal .agenda-n {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ws-primary);
+}
+
+.reveal .outcomes li::before,
+.reveal .steps li::before {
+  content: counter(item);
+}
+
+
+.reveal .agenda ul,
+.reveal .cost-rules + .fragment p:not(:first-child) {
+  font-family: var(--ws-font-sans);
+  font-size: 0.7em;
+  color: var(--ws-muted);
+}
+
+
+.reveal .profiles {
+  display: flex;
+}
+
+.reveal .profiles > .column {
+  flex: 1 1 0;
+  width: auto;
+}
+
+
+.reveal .outcomes {
+  width: fit-content;
+  margin: 0 auto;
+  font-size: 0.8em;
+  line-height: 1.3;
+}
+
+.reveal .outcomes p {
+  margin: 0 0 10px 1.8em;
+  color: var(--ws-muted);
+}
+
+.reveal .outcomes li {
+  margin: 0 0 4px;
+}
+
+
+.reveal .agenda {
+  margin-top: 28px;
+}
+
+.reveal .agenda > div {
+  margin-bottom: 26px;
+}
+
+.reveal .agenda p {
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.reveal .slides .agenda ul {
+  margin-left: 1.1em;
+}
+
+.reveal .agenda ul > li {
+  margin: 0 0 0.2em;
+  padding-left: 1em;
+  line-height: 1.3;
+}
+
+
+.reveal .agenda ul > li::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 calc(1em - 6px) 0 -1em;
+  border-radius: 50%;
+  background: var(--ws-primary);
+  vertical-align: middle;
+}
+
+
+.reveal .objects {
+  display: grid;
+  grid-template-columns: 720px 1fr;
+  column-gap: 56px;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.reveal .objects-figure {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.reveal .slides section .objects-figure .fragment {
+  transform: none;
+}
+
+.reveal .objects-figure .floor {
+  fill: none;
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+}
+
+.reveal .objects-figure .cell-area {
+  fill: none;
+  stroke: var(--ws-neutral-hatch);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 5;
+}
+
+.reveal .objects-figure .cell-tint {
+  fill: var(--ws-surface);
+}
+
+
+.reveal .objects-figure .cycle {
+  fill: var(--ws-primary-light);
+  fill-opacity: 0.9;
+}
+
+.reveal .objects-figure .cycle-ring {
+  fill: var(--ws-paper);
+  stroke: var(--ws-primary);
+  stroke-width: 3;
+}
+
+.reveal .objects-figure .machine {
+  fill: var(--ws-ink);
+}
+
+.reveal .objects-figure text {
+  font-family: var(--ws-font-sans);
+  font-size: 20px;
+  fill: var(--ws-ink);
+}
+
+.reveal .objects-figure .cell-label,
+.reveal .objects-figure .disposition {
+  font-size: 18px;
+}
+
+.reveal .objects-figure .cell-capacity {
+  font-size: 15px;
+  fill: var(--ws-muted);
+}
+
+.reveal .objects-figure .product-label {
+  fill: var(--ws-primary);
+}
+
+.reveal .definitions {
+  font-size: 0.8em;
+  line-height: 1.35;
+}
+
+.reveal .definitions > div + div {
+  margin-top: 0.9em;
+}
+
+.reveal .definitions p {
+  margin: 0;
+}
+
+
+.reveal .term {
+  font-style: italic;
+  color: var(--ws-primary);
+}
+
+
+.reveal .matrices {
+  margin-top: 20px;
+}
+
+
+.reveal .matrices-figure {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.reveal .slides section .matrices-figure .fragment {
+  transform: none;
+}
+
+.reveal .matrices > .fragment p {
+  margin: 48px 0 0;
+  font-size: 0.9em;
+}
+
+.reveal .matrices-figure text {
+  font-family: var(--ws-font-sans);
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+  fill: var(--ws-ink);
+}
+
+.reveal .matrices-figure .panel-heading,
+.reveal .matrices-figure .axis-label,
+.reveal .matrices-figure .permutation-label {
+  font-size: 17px;
+  fill: var(--ws-muted);
+}
+
+.reveal .matrices-figure .grid {
+  fill: none;
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+}
+
+.reveal .matrices-figure .zero {
+  fill: var(--ws-neutral-hatch);
+}
+
+.reveal .matrices-figure .permutation-arrow {
+  fill: none;
+  stroke: var(--ws-muted);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.reveal .matrices-figure .block {
+  fill: var(--ws-primary-light);
+  stroke: var(--ws-primary);
+  stroke-width: 1.5;
+}
+
+.reveal .matrices-figure .bracket {
+  fill: none;
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .matrices-figure .block-label {
+  fill: var(--ws-primary);
+}
+
+
+.reveal .profiles {
+  gap: 72px;
+  margin-top: 64px;
+}
+
+.reveal .profiles > .column {
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+.reveal .profiles > .column > p:first-child {
+  margin: 0 0 34px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ws-rule);
+  font-size: 1.08em;
+  line-height: 1.25;
+  color: var(--ws-ink);
+}
+
+.reveal .slides section .profiles ul > li {
+  margin: 0 0 1.45em;
+}
+
+.reveal .slides section .profiles ul > li:last-child {
+  margin-bottom: 0;
+}
+
+
+.reveal .steps {
+  margin-top: 40px;
+}
+
+.reveal .steps li {
+  margin: 0 0 22px;
+}
+
+
+.reveal .cost-rules {
+  margin-top: 32px;
+}
+
+.reveal .cost-rules li {
+  position: relative;
+  padding-left: 1.8em;
+}
+
+.reveal .cost-value {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ws-ink);
+}
+
+.reveal .cost-rules + .fragment {
+  margin-top: 28px;
+}
+
+.reveal .cost-rules + .fragment p {
+  margin: 0;
+}
+
+.reveal .cost-rules + .fragment p:not(:first-child) {
+  text-align: center;
+}
+
+.reveal .cost-rules ~ .fragment table {
+  margin-top: 28px;
+  font-size: 0.8em;
+}
+
+
+.reveal .step-slide {
+  display: grid;
+  grid-template-columns: 580px 1fr;
+  column-gap: 44px;
+  align-items: start;
+  margin-top: 18px;
+}
+
+.reveal .step-text {
+  font-size: 0.66em;
+  line-height: 1.3;
+}
+
+.reveal .step-text p {
+  margin: 0;
+}
+
+.reveal .step-text > .fragment + .fragment {
+  margin-top: 14px;
+}
+
+.reveal .step-figure {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.reveal .slides section .step-figure .fragment {
+  transform: none;
+}
+
+.reveal .step-figure text {
+  font-family: var(--ws-font-sans);
+  font-size: 22px;
+  font-variant-numeric: lining-nums tabular-nums;
+  fill: var(--ws-ink);
+}
+
+.reveal .step-figure .sup,
+.reveal .step-figure .sub {
+  font-size: 0.7em;
+}
+
+.reveal .step-figure .machine {
+  fill: var(--ws-ink);
+}
+
+.reveal .step-figure line,
+.reveal .step-figure path,
+.reveal .step-figure .chevron {
+  fill: none;
+  stroke: var(--ws-ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+
+.reveal .step-figure .axis {
+  stroke: var(--ws-chart-grid);
+  stroke-width: 1;
+}
+
+.reveal .step-figure .axis.baseline {
+  stroke: var(--ws-chart-axis);
+}
+
+.reveal .step-figure .tick {
+  font-size: 18px;
+  fill: var(--ws-muted);
+}
+
+.reveal .step-figure .value,
+.reveal .step-figure .gap-label,
+.reveal .step-figure .series-label {
+  font-size: 18px;
+}
+
+.reveal .step-figure .point {
+  stroke: var(--ws-paper);
+  stroke-width: 2;
+}
+
+.reveal .step-figure .point.brute {
+  fill: var(--ws-muted);
+}
+
+.reveal .step-figure .point.dp {
+  fill: var(--ws-primary);
+}
+
+.reveal .step-figure .gap {
+  stroke: var(--ws-muted);
+  stroke-width: 1.5;
+}
+
+
+.reveal .overview {
+  margin-top: 28px;
+}
+
+.reveal .overview > div {
+  display: grid;
+  grid-template-columns: 240px 230px 1fr;
+  column-gap: 40px;
+  align-items: center;
+  padding: 18px 0;
+  border-top: 1px solid var(--ws-rule);
+  font-size: 0.9em;
+}
+
+.reveal .overview > div:last-child {
+  border-bottom: 1px solid var(--ws-rule);
+}
+
+.reveal .overview p {
+  margin: 0;
+  color: var(--ws-ink);
+}
+
+.reveal .overview .glyph svg {
+  display: block;
+  width: 240px;
+  height: auto;
+}
+
+
+.reveal .metric-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 210px);
+  margin-top: 4px;
+  border-bottom: 1px solid var(--ws-rule);
+  font-size: 0.6em;
+  line-height: 1.2;
+}
+
+.reveal .metric-tabs > p {
+  grid-row: 1;
+  margin: 0;
+  padding-bottom: 8px;
+  color: var(--ws-muted);
+}
+
+.reveal .metric-tabs.on-cooccurrence > p:nth-of-type(1),
+.reveal .metric-tabs.on-jaccard > p:nth-of-type(2),
+.reveal .metric-tabs.on-lift > p:nth-of-type(3) {
+  color: var(--ws-primary);
+}
+
+.reveal .metric-tabs .tab-marker {
+  grid-row: 2;
+  height: 2px;
+  margin: 0 24px -1px 0;
+  background: var(--ws-primary);
+}
+
+.reveal .metric-tabs.on-cooccurrence .tab-marker {
+  grid-column: 1;
+}
+
+.reveal .metric-tabs.on-jaccard .tab-marker {
+  grid-column: 2;
+}
+
+.reveal .metric-tabs.on-lift .tab-marker {
+  grid-column: 3;
+}
+
+
+.reveal .metric-body {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  column-gap: 56px;
+  align-items: center;
+  align-content: center;
+  min-height: 480px;
+  font-size: 0.84em;
+  line-height: 1.3;
+}
+
+.reveal .metric-body p {
+  margin: 0;
+}
+
+.reveal .use-case svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.reveal .formulas > p:has(+ p > .math.display) {
+  font-style: italic;
+  color: var(--ws-primary);
+}
+
+.reveal .formulas > p:has(> .math.display) + p {
+  font-size: 0.8em;
+  line-height: 1.25;
+  color: var(--ws-muted);
+}
+
+.reveal .formulas > p:has(> .math.display) + p:not(:last-child) {
+  margin-bottom: 28px;
+}
+
+
+.reveal .formulas .MathJax_Display {
+  margin: 2px 0 6px !important;
+  text-align: left !important;
+}
+
+
+.reveal .example-stage,
+.reveal .example-steps {
+  display: grid;
+  align-items: start;
+}
+
+.reveal .example-stage > *,
+.reveal .example-steps > * {
+  grid-area: 1 / 1;
+}
+
+
+.reveal .example-stage {
+  min-height: 276px;
+  margin-top: 14px;
+}
+
+.reveal .example-stage svg {
+  display: block;
+  height: auto;
+  overflow: visible;
+}
+
+.reveal .example-stage .product-strip {
+  width: 100%;
+}
+
+
+.reveal .example-stage svg:not(.product-strip) {
+  width: 720px;
+}
+
+
+.reveal .example-stage svg.pairs-cooccurrence {
+  width: 900px;
+}
+
+.reveal .example-steps {
+  margin-top: 22px;
+  font-size: 0.86em;
+  line-height: 1.3;
+}
+
+.reveal .example-steps p {
+  margin: 0;
+}
+
+.reveal .example-steps > .conclusion {
+  font-size: 0.88em;
+}
+
+
+.reveal .calc {
+  white-space: nowrap;
+}
+
+
+.reveal .question {
+  margin-top: 16px;
+  font-size: 0.72em;
+  font-style: italic;
+  color: var(--ws-muted);
+}
+
+.reveal .question p {
+  margin: 0;
+}
+
+.reveal .slides section .metric-figure .fragment,
+.reveal .slides section .example-figure .fragment {
+  transform: none;
+}
+
+.reveal .metric-figure *,
+.reveal .example-figure * {
+  vector-effect: non-scaling-stroke;
+}
+
+.reveal .metric-figure text,
+.reveal .example-figure text {
+  font-family: var(--ws-font-sans);
+  font-size: 18px;
+  fill: var(--ws-ink);
+}
+
+
+.reveal .metric-figure text {
+  font-size: 22px;
+}
+
+.reveal .product-strip text {
+  font-size: 18px;
+}
+
+.reveal .product-strip text:not(.column):not(.highlight-label) {
+  font-size: 22px;
+}
+
+.reveal .metric-figure .faint,
+.reveal .example-figure .faint {
+  fill: var(--ws-rule);
+}
+
+.reveal .metric-figure .faint-strong,
+.reveal .example-figure .faint-strong {
+  fill: var(--ws-muted);
+}
+
+.reveal .metric-figure .shared-label,
+.reveal .example-figure .shared-label {
+  fill: var(--ws-primary);
+}
+
+.reveal .metric-figure .frame,
+.reveal .metric-figure .member,
+.reveal .metric-figure .cell,
+.reveal .example-figure .member,
+.reveal .example-figure .cell {
+  fill: none;
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+}
+
+.reveal .metric-figure .member.shared,
+.reveal .example-figure .highlight,
+.reveal .pairs-cooccurrence .shared {
+  fill: var(--ws-paper);
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .metric-figure .cell.shared,
+.reveal .pairs-jaccard .shared {
+  fill: var(--ws-primary);
+  stroke: var(--ws-paper);
+  stroke-width: 2;
+}
+
+.reveal .metric-figure .link,
+.reveal .example-figure .link {
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .example-figure .highlight-label {
+  fill: var(--ws-primary);
+}
+
+
+.reveal .example-figure .band {
+  fill: var(--ws-primary-light);
+}
+
+.reveal .example-figure .fragment .link {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.8s ease-in-out 0.15s;
+}
+
+.reveal .example-figure .fragment.visible .link {
+  stroke-dashoffset: 0;
+}
+
+.reveal .metric-figure .expected,
+.reveal .example-figure .expected {
+  fill: none;
+  stroke: var(--ws-ink);
+  stroke-width: 1.5;
+}
+
+.reveal .metric-figure .observed,
+.reveal .example-figure .observed {
+  fill: var(--ws-primary);
+}
+
+
+.reveal .metric-figure .observed {
+  stroke: var(--ws-paper);
+  stroke-width: 2;
+}
+
+.reveal .metric-figure .math {
+  font-style: italic;
+}
+
+.reveal .metric-figure .unit-mark,
+.reveal .example-figure .unit-mark {
+  stroke: var(--ws-ink);
+  stroke-width: 1.5;
+}
+
+.reveal .metric-figure .axis,
+.reveal .example-figure .axis {
+  stroke: var(--ws-muted);
+  stroke-width: 1;
+}
+
+
+.reveal .counting {
+  margin-top: 6px;
+  font-size: 0.64em;
+  line-height: 1.3;
+}
+
+.reveal .counting > div {
+  display: grid;
+  grid-template-columns: 1fr 460px;
+  column-gap: 48px;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 1px solid var(--ws-rule);
+}
+
+.reveal .counting p {
+  margin: 0;
+}
+
+.reveal .counting .fragment .fragment {
+  margin-top: 8px;
+}
+
+.reveal .counting-figure {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.reveal .slides section .counting-figure .fragment {
+  transform: none;
+}
+
+.reveal .counting-figure text {
+  font-family: var(--ws-font-sans);
+  font-size: 17px;
+  font-variant-numeric: lining-nums tabular-nums;
+  fill: var(--ws-ink);
+}
+
+.reveal .counting-figure .muted {
+  fill: var(--ws-muted);
+}
+
+.reveal .counting-figure .option {
+  fill: none;
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+}
+
+.reveal .counting-figure .dept-1:is(.chosen, .segment, .member) {
+  fill: var(--ws-primary);
+  stroke: none;
+}
+
+.reveal .counting-figure .dept-2:is(.chosen, .segment, .member) {
+  fill: var(--ws-secondary);
+  stroke: none;
+}
+
+.reveal .counting-figure .dept-3:is(.chosen, .segment, .member) {
+  fill: var(--ws-sand);
+  stroke: none;
+}
+
+.reveal .counting-figure .size-label {
+  font-size: 15px;
+}
+
+.reveal .counting-figure .on-dept-1,
+.reveal .counting-figure .on-dept-2 {
+  fill: var(--ws-paper);
+}
+
+.reveal .counting-figure .brace {
+  fill: none;
+  stroke: var(--ws-muted);
+  stroke-width: 1.5;
+}
+
+
+.reveal .distribution-figure .bar {
+  fill: var(--ws-secondary);
+}
+
+.reveal .distribution-figure .quantile-line {
+  stroke: var(--ws-ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.reveal .distribution-figure .share {
+  font-size: 18px;
+}
+
+.reveal .distribution-figure .minimum-line {
+  stroke: var(--ws-primary);
+  stroke-width: 1.5;
+}
+
+.reveal .distribution-figure .minimum-dot {
+  fill: var(--ws-primary);
+}
+
+.reveal .distribution-figure .minimum-label {
+  font-size: 18px;
+  fill: var(--ws-primary);
+}
+
+.reveal .partition-figure .department-name,
+.reveal .partition-figure .capacity,
+.reveal .partition-figure .touched {
+  font-size: 18px;
+  fill: var(--ws-muted);
+}
+
+.reveal .partition-figure .slot {
+  fill: none;
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+}
+
+.reveal .partition-figure .slot.empty {
+  stroke: var(--ws-neutral-hatch);
+  stroke-dasharray: 5 5;
+}
+
+.reveal .partition-figure .machine,
+.reveal .partition-figure .assignment,
+.reveal .partition-figure .product-name {
+  font-size: 19px;
+}
+
+.reveal .partition-figure .math {
+  font-style: italic;
+}
+
+.reveal .partition-figure .chosen-department {
+  fill: none;
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .partition-figure .chosen-slot {
+  fill: var(--ws-primary-light);
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .partition-figure .assignment,
+.reveal .partition-figure .touched.on,
+.reveal .partition-figure .product-name {
+  fill: var(--ws-primary);
+}
+
+.reveal .partition-figure .product-name {
+  font-weight: 600;
+}
+
+
+.reveal .partition-figure .hyperedge {
+  fill: var(--ws-primary-light);
+  stroke: var(--ws-primary);
+  stroke-width: 2.5;
+}
+
+
+.reveal .partition-figure .untouched {
+  fill: var(--ws-paper);
+  fill-opacity: 0.7;
+}
+
+
+.reveal .partition-figure .band {
+  stroke: none;
+}
+
+.reveal .partition-figure .band.dept-1 { fill: var(--ws-primary); }
+.reveal .partition-figure .band.dept-2 { fill: var(--ws-secondary); }
+.reveal .partition-figure .band.dept-3 { fill: var(--ws-sand); }
+
+
+.reveal .optimum-stage {
+  margin-top: 44px;
+}
+
+.reveal .optimum-stage svg {
+  overflow: visible;
+}
+
+.reveal .optimum-stage + .example-steps {
+  margin-top: 44px;
+}
+
+.reveal .optimum-figure .machine-box {
+  fill: var(--ws-paper);
+  stroke: var(--ws-ink);
+  stroke-width: 1.5;
+}
+
+.reveal .optimum-figure .machine {
+  font-size: 30px;
+}
+
+.reveal .optimum-figure .machine.asked {
+  font-weight: 600;
+}
+
+.reveal .optimum-figure .link line {
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .optimum-figure .shared-product {
+  fill: var(--ws-paper);
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .optimum-figure .product-code {
+  font-size: 24px;
+  fill: var(--ws-primary);
+}
+
+.reveal .optimum-figure .cell-region.dept-1 { fill: var(--ws-primary-light); }
+.reveal .optimum-figure .cell-region.dept-2 { fill: var(--ws-secondary-light); }
+
+.reveal .optimum-figure .cell-name {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.reveal .optimum-figure .cell-name.dept-1 { fill: var(--ws-primary); }
+.reveal .optimum-figure .cell-name.dept-2 { fill: var(--ws-secondary); }
+
+.reveal .optimum-figure .members {
+  font-size: 21px;
+  fill: var(--ws-muted);
+}
+
+
+.reveal .step-slide + .conclusion,
+.reveal .counting + .conclusion,
+.reveal .table-note + .conclusion {
+  margin-top: 16px;
+  font-size: 0.75em;
+}
+
+
+.reveal table.exact-methods {
+  width: 100%;
+  margin: 18px 0 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.6em;
+  line-height: 1.3;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.reveal table.exact-methods th,
+.reveal table.exact-methods td {
+  padding: 10px 22px 10px 0;
+  border: none;
+  border-bottom: 1px solid var(--ws-rule);
+  vertical-align: top;
+  text-align: left;
+}
+
+.reveal table.exact-methods thead th {
+  padding-top: 0;
+  border-bottom: 1px solid var(--ws-primary);
+  font-size: 0.92em;
+  font-weight: 600;
+  vertical-align: bottom;
+}
+
+.reveal table.exact-methods thead th:nth-child(1) { width: 17%; }
+.reveal table.exact-methods thead th:nth-child(2) { width: 25%; }
+.reveal table.exact-methods thead th:nth-child(3) { width: 26%; }
+.reveal table.exact-methods thead th:nth-child(4) { width: 32%; }
+
+.reveal table.exact-methods tbody th {
+  font-weight: 600;
+}
+
+.reveal table.exact-methods tbody td:first-of-type {
+  color: var(--ws-muted);
+}
+
+.reveal table.exact-methods sup {
+  font-size: 0.7em;
+  vertical-align: 0.5em;
+  line-height: 0;
+}
+
+.reveal .table-note {
+  margin-top: 12px;
+  font-size: 0.56em;
+  color: var(--ws-muted);
+}
+
+.reveal .table-note p {
+  margin: 0;
+}
+
+
+.reveal .names {
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ws-rule);
+  font-size: 0.72em;
+}
+
+.reveal .names p {
+  margin: 0 0 6px;
+}
+
+
+.reveal .books {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 36px;
+  margin-top: 24px;
+  font-size: 0.64em;
+  line-height: 1.3;
+}
+
+.reveal .books p {
+  margin: 0 0 10px;
+}
+
+.reveal .books img.cover {
+  display: block;
+  height: 250px;
+  width: auto;
+  margin: 0 0 14px;
+  border: 1px solid var(--ws-rule);
+}
+
+.reveal .book-title {
+  font-style: italic;
+}
+
+.reveal .book-author,
+.reveal .book-publisher {
+  color: var(--ws-muted);
+}
+
+
+.reveal .focus-slide {
+  display: grid;
+  justify-items: center;
+  margin-top: 10px;
+}
+
+.reveal .focus-slide > svg {
+  grid-area: 1 / 1;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 470px;
+}
+
+.reveal .focus-slide > .where {
+  grid-area: 2 / 1;
+  max-width: 1000px;
+  margin-top: 14px;
+  font-size: 0.7em;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.reveal .focus-slide .where p {
+  margin: 0;
+}
+
+.reveal .focus-slide.transition > svg {
+  width: 1100px;
+  height: auto;
+  margin-top: 20px;
+}
+
+.reveal .focus-slide.transition > .where {
+  margin-top: 28px;
+  font-size: 0.8em;
+}
+
+.reveal .focus-slide.data-types > svg {
+  width: 1240px;
+  height: auto;
+  margin-top: 24px;
+}
+
+
+.reveal .transition-figure .machine {
+  fill: var(--ws-ink);
+  stroke: var(--ws-paper);
+  stroke-width: 2;
+  transition: fill 0.45s ease;
+}
+
+.reveal .transition-figure .colour-trigger.visible ~ .left .dept-1,
+.reveal .transition-figure .machine[data-side="right"].dept-1 { fill: var(--ws-primary); }
+.reveal .transition-figure .colour-trigger.visible ~ .left .dept-2,
+.reveal .transition-figure .machine[data-side="right"].dept-2 { fill: var(--ws-secondary); }
+.reveal .transition-figure .colour-trigger.visible ~ .left .dept-3,
+.reveal .transition-figure .machine[data-side="right"].dept-3 { fill: var(--ws-sand); }
+
+.reveal .transition-figure .cell-area {
+  fill: none;
+  stroke: var(--ws-neutral-hatch);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 5;
+}
+
+.reveal .transition-figure .slot {
+  fill: none;
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+}
+
+.reveal .transition-figure .algorithm line,
+.reveal .transition-figure .algorithm .chevron {
+  stroke: var(--ws-muted);
+  stroke-width: 2.5;
+}
+
+.reveal .transition-figure .arrow-label {
+  font-size: 24px;
+  fill: var(--ws-ink);
+}
+
+
+.reveal .data-types-figure .axis {
+  stroke: var(--ws-chart-axis);
+  stroke-width: 2;
+}
+
+.reveal .data-types-figure .point,
+.reveal .data-types-figure .node,
+.reveal .data-types-figure .leaf-dot {
+  fill: var(--ws-ink);
+  stroke: var(--ws-paper);
+  stroke-width: 1.5;
+}
+
+.reveal .data-types-figure .cut {
+  stroke: var(--ws-rule);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 5;
+}
+
+.reveal .data-types-figure .edge {
+  stroke: var(--ws-neutral-hatch);
+  stroke-linecap: round;
+}
+
+.reveal .data-types-figure .edge.faint {
+  stroke: var(--ws-rule);
+}
+
+.reveal .data-types-figure .algorithm {
+  font-size: 30px;
+  fill: var(--ws-primary);
+}
+
+.reveal .data-types-figure .data-kind {
+  font-size: 25px;
+}
+
+
+.reveal :is(.kmeans-figure, .agglomerative-figure) .group-0 { --group: var(--ws-primary); }
+.reveal :is(.kmeans-figure, .agglomerative-figure) .group-1 { --group: var(--ws-secondary); }
+.reveal :is(.kmeans-figure, .agglomerative-figure) .group-2 { --group: var(--ws-sand); }
+
+.reveal :is(.kmeans-figure, .agglomerative-figure) .axis {
+  fill: none;
+  stroke: var(--ws-chart-axis);
+  stroke-width: 1.5;
+}
+
+.reveal :is(.kmeans-figure, .agglomerative-figure) .axis-name {
+  font-size: 20px;
+  font-style: italic;
+  fill: var(--ws-muted);
+}
+
+.reveal :is(.kmeans-figure, .agglomerative-figure) .point {
+  fill: var(--ws-ink);
+  stroke: var(--ws-paper);
+  stroke-width: 1.5;
+  transition: fill 0.45s ease;
+}
+
+.reveal .kmeans-figure .first-trigger.visible ~ .points .first-0 { fill: var(--ws-primary); }
+.reveal .kmeans-figure .first-trigger.visible ~ .points .first-1 { fill: var(--ws-secondary); }
+.reveal .kmeans-figure .first-trigger.visible ~ .points .first-2 { fill: var(--ws-sand); }
+.reveal :is(.kmeans-figure, .agglomerative-figure) .final-trigger.visible ~ .points .final-0 { fill: var(--ws-primary); }
+.reveal :is(.kmeans-figure, .agglomerative-figure) .final-trigger.visible ~ .points .final-1 { fill: var(--ws-secondary); }
+.reveal :is(.kmeans-figure, .agglomerative-figure) .final-trigger.visible ~ .points .final-2 { fill: var(--ws-sand); }
+
+.reveal .kmeans-figure .centre,
+.reveal .kmeans-figure .ghost {
+  fill: var(--ws-paper);
+  stroke: var(--group);
+  stroke-width: 3.5;
+}
+
+.reveal .kmeans-figure .ghost {
+  fill: none;
+  stroke-width: 2;
+  stroke-dasharray: 3 4;
+}
+
+.reveal .kmeans-figure .spoke {
+  stroke: var(--group);
+  stroke-width: 1.5;
+}
+
+.reveal .kmeans-figure .move line,
+.reveal .kmeans-figure .move .chevron {
+  stroke: var(--group);
+  stroke-width: 2.5;
+}
+
+.reveal .kmeans-figure .trail {
+  fill: none;
+  stroke: var(--group);
+  stroke-width: 2;
+}
+
+.reveal .kmeans-figure .recolour {
+  fill: var(--group);
+  stroke: var(--ws-paper);
+  stroke-width: 1.5;
+}
+
+
+.reveal .kmeans-figure .auto {
+  opacity: 0;
+}
+
+.reveal .kmeans-figure .fragment.visible > .auto {
+  animation: kmeans-in 0.4s ease var(--at) forwards;
+}
+
+.reveal .kmeans-figure .fragment.visible > .auto[style*="--out"] {
+  animation: kmeans-in 0.4s ease var(--at) forwards, kmeans-out 0.4s ease var(--out) forwards;
+}
+
+@keyframes kmeans-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes kmeans-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.reveal .kmeans-figure .iterations {
+  font-size: 20px;
+}
+
+
+.reveal .agglomerative-figure .hull {
+  fill: var(--ws-neutral-light);
+  stroke: var(--ws-neutral-hatch);
+  stroke-width: 1.5;
+}
+
+.reveal .agglomerative-figure .hull.final {
+  fill: var(--group);
+  fill-opacity: 0.16;
+  stroke: var(--group);
+  stroke-width: 2;
+}
+
+
+.reveal .dendrogram-figure .leaf,
+.reveal .dendrogram-figure .leaf-mark {
+  font-size: 19px;
+}
+
+.reveal .dendrogram-figure .leaf-mark {
+  fill: var(--ws-primary);
+}
+
+.reveal .dendrogram-figure .link {
+  fill: none;
+  stroke: var(--ws-ink);
+  stroke-width: 2.5;
+  transition: stroke 0.45s ease;
+}
+
+.reveal .dendrogram-figure .leaf-dot {
+  fill: var(--ws-ink);
+  transition: fill 0.45s ease;
+}
+
+.reveal .dendrogram-figure .cut-trigger.visible ~ * .dept-1 { fill: var(--ws-primary); }
+.reveal .dendrogram-figure .cut-trigger.visible ~ * .dept-2 { fill: var(--ws-secondary); }
+.reveal .dendrogram-figure .cut-trigger.visible ~ * .dept-3 { fill: var(--ws-sand); }
+.reveal .dendrogram-figure .cut-trigger.visible ~ * .link.dept-1 { fill: none; stroke: var(--ws-primary); }
+.reveal .dendrogram-figure .cut-trigger.visible ~ * .link.dept-2 { fill: none; stroke: var(--ws-secondary); }
+.reveal .dendrogram-figure .cut-trigger.visible ~ * .link.dept-3 { fill: none; stroke: var(--ws-sand); }
+
+.reveal .dendrogram-figure .join {
+  stroke: var(--ws-primary);
+  stroke-width: 4;
+}
+
+.reveal .dendrogram-figure .drop {
+  stroke: var(--ws-primary);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+}
+
+.reveal .dendrogram-figure .cut {
+  stroke: var(--ws-muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.reveal .dendrogram-figure .axis {
+  stroke: var(--ws-chart-axis);
+  stroke-width: 1.5;
+}
+
+.reveal .dendrogram-figure .tick,
+.reveal .dendrogram-figure .axis-name {
+  font-size: 17px;
+  fill: var(--ws-muted);
+}
+
+
+.reveal .community-figure .c-1 { --community: var(--ws-primary); }
+.reveal .community-figure .c-2 { --community: var(--ws-secondary); }
+.reveal .community-figure .c-3 { --community: var(--ws-sand); }
+.reveal .community-figure .c-4 { --community: var(--ws-series-3); }
+
+.reveal .community-figure .edge {
+  stroke: var(--ws-neutral-hatch);
+  stroke-linecap: round;
+  transition: stroke 0.45s ease;
+}
+
+.reveal .community-figure .edge.faint {
+  stroke: var(--ws-rule);
+}
+
+.reveal .community-figure .communities-trigger.visible ~ .edges .within {
+  stroke: var(--community);
+  transition-delay: var(--delay, 0s);
+}
+
+.reveal .community-figure .inside,
+.reveal .community-figure .leaving {
+  stroke-linecap: round;
+}
+
+.reveal .community-figure .inside {
+  stroke: var(--ws-primary);
+}
+
+.reveal .community-figure .leaving {
+  stroke: var(--ws-ink);
+}
+
+.reveal .community-figure .node {
+  fill: var(--ws-ink);
+  stroke: var(--ws-paper);
+  stroke-width: 2;
+  transition: fill 0.45s ease;
+}
+
+.reveal .community-figure .communities-trigger.visible ~ .graph .node {
+  fill: var(--community);
+  transition-delay: var(--delay, 0s);
+}
+
+.reveal .community-figure .name,
+.reveal .community-figure .name-mark {
+  font-size: 18px;
+  paint-order: stroke;
+  stroke: var(--ws-paper);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.reveal .community-figure .name-mark {
+  fill: var(--ws-primary);
+}
+
+.reveal .community-figure .strip-label {
+  font-size: 18px;
+  fill: var(--ws-muted);
+}
+
+.reveal .community-figure .member {
+  fill: var(--community);
+}
+
+.reveal .community-figure .slot {
+  fill: none;
+  stroke: var(--ws-muted);
+  stroke-width: 1.5;
+}
+
+
+.reveal .flow-figure {
+  margin-top: 16px;
+}
+
+.reveal .flow-figure text {
+  font-size: 20px;
+}
+
+.reveal .flow-figure .box {
+  fill: var(--ws-paper);
+  stroke: var(--ws-ink);
+  stroke-width: 1.5;
+}
+
+.reveal .flow-figure .arrow polyline {
+  fill: none;
+  stroke: var(--ws-ink);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.reveal .flow-figure .arrow .chevron {
+  stroke-width: 1.5;
+}
+
+.reveal .flow-figure .exit-label {
+  font-size: 18px;
+  font-weight: 600;
+  fill: var(--ws-muted);
+}
+
+.reveal .flow-figure .diagnosis,
+.reveal .flow-figure .cost-text {
+  font-size: 18px;
+  font-style: italic;
+  fill: var(--ws-muted);
+}
+
+.reveal .flow-figure :is(.header, .loop-name) {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.reveal .flow-figure .header-rule {
+  stroke: var(--ws-rule);
+  stroke-width: 1;
+}
+
+.reveal .flow-figure .box.answer {
+  stroke: var(--ws-primary);
+  stroke-width: 2;
+}
+
+.reveal .flow-figure .answer-label {
+  font-size: 18px;
+  font-weight: 600;
+  fill: var(--ws-primary);
+}
+
+.reveal .flow-figure .name {
+  font-weight: 600;
+}
+
+.reveal .flow-figure .cost-line {
+  stroke: url(#ladder-cost-gradient);
+  stroke-width: 4;
+  stroke-linecap: butt;
+}
+
+.reveal .flow-figure .cost-head .chevron {
+  stroke: var(--ws-primary);
+  stroke-width: 3;
+}
+
+.reveal .flow-figure .box.confrontation {
+  fill: var(--ws-primary-light);
+  stroke: var(--ws-primary);
+}
+
+.reveal .flow-figure .key-text {
+  font-size: 18px;
+  fill: var(--ws-muted);
+}
+
+.reveal .flow-figure + .conclusion {
+  margin-top: 14px;
+  font-size: 0.75em;
+}
+
+
+.reveal .slides section .source {
+  position: absolute;
+  left: 0;
+  bottom: -22px;
+  margin: 0;
+  font-size: 0.42em;
+  color: var(--ws-muted);
+}

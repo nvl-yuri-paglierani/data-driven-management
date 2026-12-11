@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Driven Management · Workshop di Ingegneria Gestionale, 14 dicembre 2026</title>
+  <meta name="description" content="Workshop per gli studenti di Ingegneria Gestionale, 14 dicembre 2026: slide, notebook e fogli del gioco.">
+  <meta name="author" content="Yuri Paglierani, Gaia Alessio">
+  <meta name="tdm-reservation" content="1">
+  <meta name="robots" content="noai, noimageai">
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-text">
+        <h1>Data Driven Management</h1>
+        <p class="subtitle">Guida pratica su come districarsi nella complessità degli algoritmi</p>
+        <div class="colophon">
+          <div class="speakers">
+            <p class="person">Yuri Paglierani <span class="role">ML Engineer</span></p>
+            <p class="person">Gaia Alessio <span class="role">AI Engineer</span></p>
+          </div>
+          <p class="venue">Workshop · Ingegneria Gestionale <span class="date">14 dicembre 2026</span></p>
+        </div>
+      </div>
+      <img class="plate" src="img/plate.svg" width="560" height="672"
+           alt="Grafo delle macchine della fabbrica del workshop: sono collegate le macchine usate dagli stessi prodotti, con simboli diversi per le tre celle.">
+    </header>
+
+    <main>
+      <p class="lede">Un workshop di 210 minuti per gli studenti di Ingegneria Gestionale. Un problema di layout industriale, disporre le 13 macchine di una fabbrica di mobili in 3 celle, affrontato come lo affronta un data scientist: prima a intuito, poi con una misura, poi con metodi di complessità crescente.</p>
+
+      <section class="section" aria-labelledby="risultati">
+        <h2 id="risultati">Alla fine della giornata saprete</h2>
+        <div class="section-body">
+          <ol class="outcomes">
+            <li>
+              <span class="outcome">Tradurre un problema industriale in una misura da ottimizzare</span>
+              <span class="stages">Contesto · Gioco · Soluzione esatta</span>
+            </li>
+            <li>
+              <span class="outcome">Confrontare metodi diversi sulla stessa misura</span>
+              <span class="stages">Metriche sugli insiemi · Apprendimento non supervisionato · Notebook</span>
+            </li>
+            <li>
+              <span class="outcome">Scegliere la complessità che il problema richiede</span>
+              <span class="stages">Come affrontare un problema · Conclusioni</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="giornata">
+        <h2 id="giornata">Come si svolge</h2>
+        <div class="section-body">
+          <p>In gruppo disponete su carta le 13 macchine nelle 3 celle, al massimo 5 per cella. Nella fase 1 decidete a intuito e contate i prodotti che restano in una sola cella; nella fase 2 ogni spostamento fra macchine ha un costo.</p>
+          <p>Ricopiate il layout nel modello Excel: un notebook su Colab controlla le regole e calcola prodotti soddisfatti e costo di movimentazione.</p>
+          <p>Un secondo notebook, mostrato in aula, affronta lo stesso problema con enumerazione, clustering, ricerca di comunità ed embedding e confronta i risultati sulla stessa misura.</p>
+          <p class="note">La fabbrica e i suoi dati sono inventati per il workshop.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="materiali">
+        <h2 id="materiali">Materiali</h2>
+        <div class="section-body">
+          <ul class="resources">
+            <li class="resource">
+              <h3>Presentazione</h3>
+              <p>Le slide della giornata, dal problema alla scelta della complessità. Si sfogliano nel browser con i tasti freccia.</p>
+              <ul class="links">
+                <li><a href="slides/presentazione.html">Apri le slide</a> <span class="format">HTML</span></li>
+              </ul>
+            </li>
+            <li class="resource">
+              <h3>Fogli del gioco</h3>
+              <p>Un foglio per ogni fase, con regole, pianta della fabbrica ed elenco dei prodotti, per giocare in gruppo. Si stampano in A4 fronte e retro.</p>
+              <ul class="links">
+                <li><a href="materiali/fogli/foglio-1-fase-1.pdf">Foglio 1, fase 1</a> <span class="format">PDF, 2 pagine, fronte e retro</span></li>
+                <li><a href="materiali/fogli/foglio-2-fase-2.pdf">Foglio 2, fase 2</a> <span class="format">PDF, 2 pagine, fronte e retro</span></li>
+                <li><a href="materiali/fogli/pianta.pdf">Pianta di scorta</a> <span class="format">PDF, 1 pagina, una per ogni tentativo</span></li>
+              </ul>
+            </li>
+            <li class="resource">
+              <h3>Calcolo del costo</h3>
+              <p>Caricate il file Excel del vostro gruppo: il notebook controlla che il layout rispetti le regole e calcola prodotti soddisfatti e costo di movimentazione. Su Colab serve un account Google.</p>
+              <ul class="links">
+                <li><a href="https://colab.research.google.com/github/nvl-yuri-paglierani/data-driven-management/blob/main/notebooks/01_calcolo_costo.ipynb">Apri in Colab</a> <span class="format">notebook 01</span></li>
+                <li><a href="notebooks/01_calcolo_costo.ipynb" download>Scarica il notebook</a> <span class="format">IPYNB</span></li>
+                <li><a href="materiali/layout_gruppo.xlsx" download>Modello da compilare</a> <span class="format">XLSX, una cella da 1 a 3 per ogni macchina</span></li>
+                <li><a href="materiali/esempio_layout.xlsx" download>Layout di esempio</a> <span class="format">XLSX, già compilato, per provare il notebook</span></li>
+              </ul>
+            </li>
+            <li class="resource">
+              <h3>Metodi a confronto</h3>
+              <p>Lo stesso problema affrontato con enumerazione, misure di affinità, clustering, comunità ed embedding, con un verdetto per ogni gradino della scala di complessità, poi su un’istanza più grande. In appendice, la vista a distanza e il TSP. Il notebook contiene già gli output: si legge anche senza eseguirlo.</p>
+              <ul class="links">
+                <li><a href="https://colab.research.google.com/github/nvl-yuri-paglierani/data-driven-management/blob/main/notebooks/02_metodi_a_confronto.ipynb">Apri in Colab</a> <span class="format">notebook 02</span></li>
+                <li><a href="notebooks/02_metodi_a_confronto.ipynb" download>Scarica il notebook</a> <span class="format">IPYNB</span></li>
+              </ul>
+            </li>
+            <li class="resource">
+              <h3>Dati del gioco</h3>
+              <p>Macchine, prodotti e cicli di lavorazione, con numero di celle, capacità e costi di spostamento, per rifare i conti con altri strumenti.</p>
+              <ul class="links">
+                <li><a href="data/instance.json" download>Scarica i dati</a> <span class="format">JSON</span></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="copyright">© 2026 Yuri Paglierani, Gaia Alessio</p>
+      <p>Testi, slide, notebook, fogli e dati sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it" rel="license">CC BY-NC-ND 4.0</a>: attribuzione, uso non commerciale, nessuna opera derivata.</p>
+      <p>Gli autori si riservano l’estrazione di testo e di dati da questi contenuti, ai sensi dell’articolo 4 della direttiva (UE) 2019/790.</p>
+      <p>Caratteri Source Serif 4 e Source Sans 3 di Adobe, con <a href="fonts/LICENSE-OFL.txt">licenza SIL Open Font License 1.1</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>

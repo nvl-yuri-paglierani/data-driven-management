@@ -1,0 +1,261 @@
+{
+  "machines": [
+    {
+      "id": "M01",
+      "name": "Sezionatrice"
+    },
+    {
+      "id": "M02",
+      "name": "Pantografo"
+    },
+    {
+      "id": "M03",
+      "name": "Tornio"
+    },
+    {
+      "id": "M04",
+      "name": "Bordatrice"
+    },
+    {
+      "id": "M05",
+      "name": "Foratrice CNC"
+    },
+    {
+      "id": "M06",
+      "name": "Pressa"
+    },
+    {
+      "id": "M07",
+      "name": "Incollaggio"
+    },
+    {
+      "id": "M08",
+      "name": "Levigatrice"
+    },
+    {
+      "id": "M09",
+      "name": "Verniciatura"
+    },
+    {
+      "id": "M10",
+      "name": "Essiccatoio"
+    },
+    {
+      "id": "M11",
+      "name": "Assemblaggio"
+    },
+    {
+      "id": "M12",
+      "name": "Controllo qualità"
+    },
+    {
+      "id": "M13",
+      "name": "Imballaggio"
+    }
+  ],
+  "products": [
+    {
+      "id": "P01",
+      "name": "Pensile",
+      "route": [
+        "M01",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "P02",
+      "name": "Sedia",
+      "route": [
+        "M04",
+        "M09",
+        "M11"
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "Cassettiera",
+      "route": [
+        "M02",
+        "M09",
+        "M11",
+        "M13"
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "Panca",
+      "route": [
+        "M03",
+        "M05",
+        "M06",
+        "M08",
+        "M10"
+      ]
+    },
+    {
+      "id": "P05",
+      "name": "Comodino",
+      "route": [
+        "M04",
+        "M09",
+        "M11",
+        "M13"
+      ]
+    },
+    {
+      "id": "P06",
+      "name": "Scarpiera",
+      "route": [
+        "M07",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "Scrivania",
+      "route": [
+        "M02",
+        "M09",
+        "M13"
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "Libreria",
+      "route": [
+        "M02",
+        "M04",
+        "M11",
+        "M13"
+      ]
+    },
+    {
+      "id": "P09",
+      "name": "Armadio",
+      "route": [
+        "M03",
+        "M07",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "Appendiabiti",
+      "route": [
+        "M03",
+        "M08",
+        "M09",
+        "M11"
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "Madia",
+      "route": [
+        "M01",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "P12",
+      "name": "Cassapanca",
+      "route": [
+        "M03",
+        "M08",
+        "M10",
+        "M11",
+        "M13"
+      ]
+    },
+    {
+      "id": "P13",
+      "name": "Scaffale",
+      "route": [
+        "M02",
+        "M04",
+        "M13"
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "Vetrina",
+      "route": [
+        "M01",
+        "M03",
+        "M08",
+        "M12"
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "Mensola",
+      "route": [
+        "M01",
+        "M07",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "Letto",
+      "route": [
+        "M03",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "P17",
+      "name": "Tavolino",
+      "route": [
+        "M07",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "P18",
+      "name": "Poltrona",
+      "route": [
+        "M01",
+        "M05",
+        "M06",
+        "M07",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "P19",
+      "name": "Specchiera",
+      "route": [
+        "M03",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "id": "P20",
+      "name": "Dondolo",
+      "route": [
+        "M03",
+        "M08",
+        "M11",
+        "M13"
+      ]
+    }
+  ],
+  "n_cells": 3,
+  "capacity": 5,
+  "intra_cost": 1,
+  "inter_cost": 5
+}
