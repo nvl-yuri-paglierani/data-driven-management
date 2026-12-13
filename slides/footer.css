@@ -1,0 +1,11 @@
+
+.reveal .footer.footer-default {
+  left: auto;
+  right: 52px;
+  bottom: 15px;
+  width: auto;
+  text-align: right;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--ws-muted);
+}

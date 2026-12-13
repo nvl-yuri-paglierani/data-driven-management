@@ -1,0 +1,78 @@
+
+
+.reveal .speakers {
+  display: flex;
+  justify-content: center;
+  gap: 128px;
+  margin: 20px 0 32px;
+}
+
+.reveal .speaker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.reveal .speaker p {
+  margin: 0;
+  line-height: 1.3;
+}
+
+.reveal .speaker img.portrait {
+  width: 220px;
+  height: 220px;
+  max-width: none; 
+  max-height: none;
+  margin: 0 0 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--ws-rule);
+}
+
+.reveal .speaker .speaker-name {
+  font-family: var(--ws-font-sans);
+  font-size: 0.95em;
+  color: var(--ws-ink);
+}
+
+.reveal .speaker .speaker-link {
+  font-family: var(--ws-font-sans);
+  font-size: 0.6em;
+  white-space: nowrap;
+  color: var(--ws-muted);
+  text-decoration: none;
+}
+
+.reveal .speaker .speaker-role {
+  font-family: var(--ws-font-sans);
+  font-size: 0.7em;
+  color: var(--ws-muted);
+}
+
+.reveal .farewell {
+  display: flex;
+  align-items: center;
+  margin-top: 64px;
+}
+
+.reveal .farewell img.qr {
+  width: 440px;
+  height: 440px;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+}
+
+.reveal .farewell-speakers {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 72px;
+}
+
+.reveal .farewell .speaker img.portrait {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 16px;
+}
